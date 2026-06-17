@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# 虚拟环境
+venv/
+.venv/
+env/
+
+# 模型权重 (体积大，需单独下载)
+models/
+
+# 输入输出
+input_images/
+output_images/
+*.jpg
+*.png
+*.jpeg
+*.webp
+*.bmp
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
